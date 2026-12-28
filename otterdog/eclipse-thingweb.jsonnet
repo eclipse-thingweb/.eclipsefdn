@@ -311,7 +311,14 @@ orgs.newOrg('iot.thingweb', 'eclipse-thingweb') {
       default_branch: "master",
       delete_branch_on_merge: false,
       dependabot_security_updates_enabled: true,
-      description: "VS Code extension for validating and designing W3C Thing Descriptions and Thing Models.", 
+      description: "VS Code extension for validating and designing W3C Thing Descriptions and Thing Models.",
+      homepage: "https://thingweb.io",
+      topics+: [
+        "iot",
+        "vscode-extension",
+        "web-of-things",
+        "wot"
+      ],
       web_commit_signoff_required: false,
       workflows+: {
         default_workflow_permissions: "write",
